@@ -10,7 +10,7 @@
 
 ### Bu proje nedir?
 
-Bu depo, istihbarat analizi alanının temel eserlerinden biri olan *Psychology of Intelligence Analysis* kitabının tam Türkçe çevirisini içerir. Kitabın Türkçe bir çevirisi bulunmadığı için bu çeviri, eseri Türkçe okurların erişimine sunmak amacıyla, kamu yararı gözetilerek hazırlanmıştır.
+Bu depo, istihbarat analizi alanının temel eserlerinden biri olan *Psychology of Intelligence Analysis* kitabının tam Türkçe çevirisini içerir. Kitabın Türkçe bir çevirisi bulunmadığı için bu çeviri, eseri Türkçe okurların erişimine sunmak amacıyla, kamu yararı gözetilerek hazırlanmıştır. **Bu projenini genel amacı Türkçe istihbarat eğitimini ve teknik bilimlerini daha fazla insana tanıtmak ve anlatmak için yapılmıştır**.
 
 Çeviri ticari değildir. Satılmaz, ücret alınmaz ve reklam içermez.
 
@@ -78,7 +78,7 @@ Hata ve düzeltme önerileri için de Issue açabilirsiniz.
 
 ### What is this?
 
-This repository contains a complete Turkish translation of *Psychology of Intelligence Analysis*, one of the foundational works in the field of intelligence analysis. Since no Turkish translation of the book existed, this translation was prepared in the public interest to make the work accessible to Turkish readers.
+This repository contains a complete Turkish translation of *Psychology of Intelligence Analysis*, one of the foundational works in the field of intelligence analysis. Since no Turkish translation of the book existed, this translation was prepared in the public interest to make the work accessible to Turkish readers. **The overall aim of this project is to introduce and explain Turkish intelligence training and technical sciences to a wider audience**.
 
 The translation is non-commercial. It is not sold, no fees are charged and it contains no advertising.
 
